@@ -1,14 +1,8 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-05",
   "new_growth_signals": [],
   "new_buys": [],
-  "rejected_buys": [
-    {
-      "ticker": "LIO",
-      "company": "Liontrust Asset Management",
-      "reason": "cycle_days=183 (max 150), pre_event_vol=2.49% (min 2.3%)"
-    }
-  ],
+  "rejected_buys": [],
   "new_sells": [],
   "forced_exits": [],
   "watchlist_status": [
