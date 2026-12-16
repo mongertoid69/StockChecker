@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "new_growth_signals": [],
   "new_buys": [],
   "rejected_buys": [],
@@ -9,10 +9,10 @@
     {
       "ticker": "AAL",
       "company": "Anglo American plc",
-      "current_price": 3321.0,
+      "current_price": 3306.0,
       "peak_price": 4306.0,
-      "pct_below_peak": 22.9,
-      "still_needs_to_fall_pct": 7.1
+      "pct_below_peak": 23.2,
+      "still_needs_to_fall_pct": 6.8
     },
     {
       "ticker": "AAS",
@@ -25,74 +25,74 @@
     {
       "ticker": "AJB",
       "company": "AJ Bell",
-      "current_price": 596.5,
+      "current_price": 592.5,
       "peak_price": 619.5,
-      "pct_below_peak": 3.7,
-      "still_needs_to_fall_pct": 26.3
+      "pct_below_peak": 4.4,
+      "still_needs_to_fall_pct": 25.6
     },
     {
       "ticker": "APN",
       "company": "Applied Nutrition",
-      "current_price": 312.0,
+      "current_price": 306.5,
       "peak_price": 350.5,
-      "pct_below_peak": 11.0,
-      "still_needs_to_fall_pct": 19.0
+      "pct_below_peak": 12.6,
+      "still_needs_to_fall_pct": 17.4
     },
     {
       "ticker": "ATT",
       "company": "Allianz Technology Trust",
-      "current_price": 596.0,
+      "current_price": 602.0,
       "peak_price": 785.0,
-      "pct_below_peak": 24.1,
-      "still_needs_to_fall_pct": 5.9
+      "pct_below_peak": 23.3,
+      "still_needs_to_fall_pct": 6.7
     },
     {
       "ticker": "BA",
       "company": "BAE Systems",
-      "current_price": 2147.0,
+      "current_price": 2105.0,
       "peak_price": 2270.0,
-      "pct_below_peak": 5.4,
-      "still_needs_to_fall_pct": 24.6
+      "pct_below_peak": 7.3,
+      "still_needs_to_fall_pct": 22.7
     },
     {
       "ticker": "BAB",
       "company": "Babcock International",
-      "current_price": 1223.0,
+      "current_price": 1219.0,
       "peak_price": 1225.0,
-      "pct_below_peak": 0.2,
-      "still_needs_to_fall_pct": 29.8
+      "pct_below_peak": 0.5,
+      "still_needs_to_fall_pct": 29.5
     },
     {
       "ticker": "BGEO",
       "company": "Lion Finance Group",
-      "current_price": 12520.0,
+      "current_price": 12410.0,
       "peak_price": 14600.0,
-      "pct_below_peak": 14.2,
-      "still_needs_to_fall_pct": 15.8
+      "pct_below_peak": 15.0,
+      "still_needs_to_fall_pct": 15.0
     },
     {
       "ticker": "BME",
       "company": "B&M",
-      "current_price": 348.0,
+      "current_price": 344.2,
       "peak_price": 362.2,
-      "pct_below_peak": 3.9,
-      "still_needs_to_fall_pct": 26.1
+      "pct_below_peak": 5.0,
+      "still_needs_to_fall_pct": 25.0
     },
     {
       "ticker": "BMY",
       "company": "Bloomsbury Publishing",
-      "current_price": 630.72,
+      "current_price": 626.0,
       "peak_price": 687.0,
-      "pct_below_peak": 8.2,
-      "still_needs_to_fall_pct": 21.8
+      "pct_below_peak": 8.9,
+      "still_needs_to_fall_pct": 21.1
     },
     {
       "ticker": "BOWL",
       "company": "Hollywood Bowl Group",
-      "current_price": 248.5,
+      "current_price": 247.0,
       "peak_price": 307.45,
-      "pct_below_peak": 19.2,
-      "still_needs_to_fall_pct": 10.8
+      "pct_below_peak": 19.7,
+      "still_needs_to_fall_pct": 10.3
     },
     {
       "ticker": "BOY",
@@ -105,50 +105,50 @@
     {
       "ticker": "BP",
       "company": "BP",
-      "current_price": 528.4,
+      "current_price": 525.3,
       "peak_price": 638.5,
-      "pct_below_peak": 17.2,
-      "still_needs_to_fall_pct": 12.8
+      "pct_below_peak": 17.7,
+      "still_needs_to_fall_pct": 12.3
     },
     {
       "ticker": "BPT",
       "company": "Bridgepoint Group",
-      "current_price": 394.6,
+      "current_price": 391.2,
       "peak_price": 427.0,
-      "pct_below_peak": 7.6,
-      "still_needs_to_fall_pct": 22.4
+      "pct_below_peak": 8.4,
+      "still_needs_to_fall_pct": 21.6
     },
     {
       "ticker": "BYIT",
       "company": "Bytes Technology Group",
-      "current_price": 450.0,
+      "current_price": 447.0,
       "peak_price": 473.4,
-      "pct_below_peak": 4.9,
-      "still_needs_to_fall_pct": 25.1
+      "pct_below_peak": 5.6,
+      "still_needs_to_fall_pct": 24.4
     },
     {
       "ticker": "CCC",
       "company": "Computacenter",
-      "current_price": 4526.0,
+      "current_price": 4592.0,
       "peak_price": 5695.0,
-      "pct_below_peak": 20.5,
-      "still_needs_to_fall_pct": 9.5
+      "pct_below_peak": 19.4,
+      "still_needs_to_fall_pct": 10.6
     },
     {
       "ticker": "CCEP",
       "company": "Coca-Cola Europacific Partners",
-      "current_price": 9085.0,
+      "current_price": 9155.0,
       "peak_price": 9375.0,
-      "pct_below_peak": 3.1,
-      "still_needs_to_fall_pct": 26.9
+      "pct_below_peak": 2.3,
+      "still_needs_to_fall_pct": 27.7
     },
     {
       "ticker": "CCH",
       "company": "Coca-Cola HBC",
-      "current_price": 4622.0,
+      "current_price": 4550.0,
       "peak_price": 5085.0,
-      "pct_below_peak": 9.1,
-      "still_needs_to_fall_pct": 20.9
+      "pct_below_peak": 10.5,
+      "still_needs_to_fall_pct": 19.5
     },
     {
       "ticker": "CHG",
@@ -161,10 +161,10 @@
     {
       "ticker": "CMCX",
       "company": "CMC Markets",
-      "current_price": 615.07,
+      "current_price": 604.0,
       "peak_price": 785.0,
-      "pct_below_peak": 21.6,
-      "still_needs_to_fall_pct": 8.4
+      "pct_below_peak": 23.1,
+      "still_needs_to_fall_pct": 6.9
     },
     {
       "ticker": "CNE",
@@ -177,26 +177,26 @@
     {
       "ticker": "CPG",
       "company": "Compass Group",
-      "current_price": 36.99,
+      "current_price": 36.02,
       "peak_price": 37.12,
-      "pct_below_peak": 0.4,
-      "still_needs_to_fall_pct": 29.6
+      "pct_below_peak": 3.0,
+      "still_needs_to_fall_pct": 27.0
     },
     {
       "ticker": "CRDA",
       "company": "Croda International",
-      "current_price": 4017.0,
+      "current_price": 4010.0,
       "peak_price": 4064.0,
-      "pct_below_peak": 1.2,
-      "still_needs_to_fall_pct": 28.8
+      "pct_below_peak": 1.3,
+      "still_needs_to_fall_pct": 28.7
     },
     {
       "ticker": "CURY",
       "company": "Currys",
-      "current_price": 139.46,
+      "current_price": 137.15,
       "peak_price": 168.2,
-      "pct_below_peak": 17.1,
-      "still_needs_to_fall_pct": 12.9
+      "pct_below_peak": 18.5,
+      "still_needs_to_fall_pct": 11.5
     },
     {
       "ticker": "DCC",
@@ -209,55 +209,55 @@
     {
       "ticker": "DPLM",
       "company": "Diploma",
-      "current_price": 7165.0,
+      "current_price": 7190.0,
       "peak_price": 7930.0,
-      "pct_below_peak": 9.6,
-      "still_needs_to_fall_pct": 20.4
+      "pct_below_peak": 9.3,
+      "still_needs_to_fall_pct": 20.7
     },
     {
       "ticker": "DSCV",
       "company": "discoverIE",
-      "current_price": 779.0,
+      "current_price": 785.0,
       "peak_price": 880.0,
-      "pct_below_peak": 11.5,
-      "still_needs_to_fall_pct": 18.5
+      "pct_below_peak": 10.8,
+      "still_needs_to_fall_pct": 19.2
     },
     {
       "ticker": "ENQ",
       "company": "EnQuest",
-      "current_price": 24.75,
+      "current_price": 25.0,
       "peak_price": 32.15,
-      "pct_below_peak": 23.0,
-      "still_needs_to_fall_pct": 7.0
+      "pct_below_peak": 22.2,
+      "still_needs_to_fall_pct": 7.8
     },
     {
       "ticker": "EVOK",
       "company": "Evoke",
-      "current_price": 47.45,
+      "current_price": 46.86,
       "peak_price": 49.25,
-      "pct_below_peak": 3.7,
-      "still_needs_to_fall_pct": 26.3
+      "pct_below_peak": 4.9,
+      "still_needs_to_fall_pct": 25.1
     },
     {
       "ticker": "EWG",
       "company": "Eurowag",
-      "current_price": 110.0,
+      "current_price": 109.71,
       "peak_price": 118.58,
-      "pct_below_peak": 7.2,
-      "still_needs_to_fall_pct": 22.8
+      "pct_below_peak": 7.5,
+      "still_needs_to_fall_pct": 22.5
     },
     {
       "ticker": "EWI",
       "company": "Edinburgh Worldwide Investment Trust",
-      "current_price": 234.0,
+      "current_price": 231.51,
       "peak_price": 288.0,
-      "pct_below_peak": 18.8,
-      "still_needs_to_fall_pct": 11.2
+      "pct_below_peak": 19.6,
+      "still_needs_to_fall_pct": 10.4
     },
     {
       "ticker": "EZJ",
       "company": "EasyJet",
-      "current_price": 697.6,
+      "current_price": 697.4,
       "peak_price": 698.4,
       "pct_below_peak": 0.1,
       "still_needs_to_fall_pct": 29.9
@@ -265,607 +265,607 @@
     {
       "ticker": "FCH",
       "company": "Funding Circle",
-      "current_price": 240.0,
+      "current_price": 242.5,
       "peak_price": 252.5,
-      "pct_below_peak": 5.0,
-      "still_needs_to_fall_pct": 25.0
+      "pct_below_peak": 4.0,
+      "still_needs_to_fall_pct": 26.0
     },
     {
       "ticker": "FSJ",
       "company": "James Fisher & Sons",
-      "current_price": 393.0,
+      "current_price": 392.0,
       "peak_price": 550.0,
-      "pct_below_peak": 28.5,
-      "still_needs_to_fall_pct": 1.5
+      "pct_below_peak": 28.7,
+      "still_needs_to_fall_pct": 1.3
     },
     {
       "ticker": "GFRD",
       "company": "Galliford Try",
-      "current_price": 684.38,
+      "current_price": 686.0,
       "peak_price": 719.0,
-      "pct_below_peak": 4.8,
-      "still_needs_to_fall_pct": 25.2
-    },
-    {
-      "ticker": "GNC",
-      "company": "Greencore",
-      "current_price": 305.4,
-      "peak_price": 311.0,
-      "pct_below_peak": 1.8,
-      "still_needs_to_fall_pct": 28.2
-    },
-    {
-      "ticker": "GROW",
-      "company": "Molten Ventures",
-      "current_price": 620.32,
-      "peak_price": 709.0,
-      "pct_below_peak": 12.5,
-      "still_needs_to_fall_pct": 17.5
-    },
-    {
-      "ticker": "GSK",
-      "company": "GSK plc",
-      "current_price": 1951.0,
-      "peak_price": 2213.8,
-      "pct_below_peak": 11.9,
-      "still_needs_to_fall_pct": 18.1
-    },
-    {
-      "ticker": "HAS",
-      "company": "Hays",
-      "current_price": 75.25,
-      "peak_price": 79.3,
-      "pct_below_peak": 5.1,
-      "still_needs_to_fall_pct": 24.9
-    },
-    {
-      "ticker": "HBR",
-      "company": "Harbour Energy",
-      "current_price": 243.0,
-      "peak_price": 308.0,
-      "pct_below_peak": 21.1,
-      "still_needs_to_fall_pct": 8.9
-    },
-    {
-      "ticker": "HFD",
-      "company": "Halfords",
-      "current_price": 254.5,
-      "peak_price": 282.0,
-      "pct_below_peak": 9.8,
-      "still_needs_to_fall_pct": 20.2
-    },
-    {
-      "ticker": "HGT",
-      "company": "Hg Capital Trust",
-      "current_price": 350.5,
-      "peak_price": 440.5,
-      "pct_below_peak": 20.4,
-      "still_needs_to_fall_pct": 9.6
-    },
-    {
-      "ticker": "HILS",
-      "company": "Hill & Smith",
-      "current_price": 3050.0,
-      "peak_price": 3320.0,
-      "pct_below_peak": 8.1,
-      "still_needs_to_fall_pct": 21.9
-    },
-    {
-      "ticker": "HLMA",
-      "company": "Halma plc",
-      "current_price": 3496.0,
-      "peak_price": 4479.81,
-      "pct_below_peak": 22.0,
-      "still_needs_to_fall_pct": 8.0
-    },
-    {
-      "ticker": "HTWS",
-      "company": "Helios Towers",
-      "current_price": 241.8,
-      "peak_price": 242.4,
-      "pct_below_peak": 0.2,
-      "still_needs_to_fall_pct": 29.8
-    },
-    {
-      "ticker": "ICG",
-      "company": "ICG",
-      "current_price": 1698.0,
-      "peak_price": 2060.0,
-      "pct_below_peak": 17.6,
-      "still_needs_to_fall_pct": 12.4
-    },
-    {
-      "ticker": "III",
-      "company": "3i",
-      "current_price": 2577.0,
-      "peak_price": 2934.0,
-      "pct_below_peak": 12.2,
-      "still_needs_to_fall_pct": 17.8
-    },
-    {
-      "ticker": "IPO",
-      "company": "IP Group",
-      "current_price": 76.4,
-      "peak_price": 80.9,
-      "pct_below_peak": 5.6,
-      "still_needs_to_fall_pct": 24.4
-    },
-    {
-      "ticker": "ITH",
-      "company": "Ithaca Energy",
-      "current_price": 222.0,
-      "peak_price": 312.6,
-      "pct_below_peak": 29.0,
-      "still_needs_to_fall_pct": 1.0
-    },
-    {
-      "ticker": "JD",
-      "company": "JD Sports",
-      "current_price": 79.25,
-      "peak_price": 97.6,
-      "pct_below_peak": 18.8,
-      "still_needs_to_fall_pct": 11.2
-    },
-    {
-      "ticker": "KLR",
-      "company": "Keller Group",
-      "current_price": 2816.0,
-      "peak_price": 3438.0,
-      "pct_below_peak": 18.1,
-      "still_needs_to_fall_pct": 11.9
-    },
-    {
-      "ticker": "KNOS",
-      "company": "Kainos",
-      "current_price": 1128.0,
-      "peak_price": 1341.0,
-      "pct_below_peak": 15.9,
-      "still_needs_to_fall_pct": 14.1
-    },
-    {
-      "ticker": "LSEG",
-      "company": "London Stock Exchange Group",
-      "current_price": 10565.0,
-      "peak_price": 10685.0,
-      "pct_below_peak": 1.1,
-      "still_needs_to_fall_pct": 28.9
-    },
-    {
-      "ticker": "LUCE",
-      "company": "Luceco",
-      "current_price": 185.67,
-      "peak_price": 240.0,
-      "pct_below_peak": 22.6,
-      "still_needs_to_fall_pct": 7.4
-    },
-    {
-      "ticker": "MAJE",
-      "company": "Majedie Investments",
-      "current_price": 334.0,
-      "peak_price": 350.0,
       "pct_below_peak": 4.6,
       "still_needs_to_fall_pct": 25.4
     },
     {
-      "ticker": "MARS",
-      "company": "Marston's",
-      "current_price": 49.24,
-      "peak_price": 60.1,
-      "pct_below_peak": 18.1,
-      "still_needs_to_fall_pct": 11.9
+      "ticker": "GNC",
+      "company": "Greencore",
+      "current_price": 302.2,
+      "peak_price": 311.0,
+      "pct_below_peak": 2.8,
+      "still_needs_to_fall_pct": 27.2
     },
     {
-      "ticker": "MER",
-      "company": "Mears Group",
-      "current_price": 432.0,
-      "peak_price": 455.0,
-      "pct_below_peak": 5.1,
-      "still_needs_to_fall_pct": 24.9
+      "ticker": "GROW",
+      "company": "Molten Ventures",
+      "current_price": 617.5,
+      "peak_price": 709.0,
+      "pct_below_peak": 12.9,
+      "still_needs_to_fall_pct": 17.1
     },
     {
-      "ticker": "MMIT",
-      "company": "Mobius Investment Trust",
-      "current_price": 159.0,
-      "peak_price": 190.0,
-      "pct_below_peak": 16.3,
-      "still_needs_to_fall_pct": 13.7
+      "ticker": "GSK",
+      "company": "GSK plc",
+      "current_price": 1910.0,
+      "peak_price": 2213.8,
+      "pct_below_peak": 13.7,
+      "still_needs_to_fall_pct": 16.3
     },
     {
-      "ticker": "MOON",
-      "company": "Moonpig",
-      "current_price": 214.4,
-      "peak_price": 297.8,
-      "pct_below_peak": 28.0,
-      "still_needs_to_fall_pct": 2.0
+      "ticker": "HAS",
+      "company": "Hays",
+      "current_price": 73.7,
+      "peak_price": 79.3,
+      "pct_below_peak": 7.1,
+      "still_needs_to_fall_pct": 22.9
     },
     {
-      "ticker": "MTLN",
-      "company": "Metlen Energy & Metals",
-      "current_price": 39.46,
-      "peak_price": 50.85,
-      "pct_below_peak": 22.4,
-      "still_needs_to_fall_pct": 7.6
+      "ticker": "HBR",
+      "company": "Harbour Energy",
+      "current_price": 242.4,
+      "peak_price": 308.0,
+      "pct_below_peak": 21.3,
+      "still_needs_to_fall_pct": 8.7
     },
     {
-      "ticker": "MTRO",
-      "company": "Metro Bank",
-      "current_price": 157.0,
-      "peak_price": 196.0,
-      "pct_below_peak": 19.9,
-      "still_needs_to_fall_pct": 10.1
-    },
-    {
-      "ticker": "NCC",
-      "company": "NCC Group",
-      "current_price": 154.0,
-      "peak_price": 177.0,
-      "pct_below_peak": 13.0,
-      "still_needs_to_fall_pct": 17.0
-    },
-    {
-      "ticker": "ONT",
-      "company": "Oxford Nanopore Technologies",
-      "current_price": 201.6,
-      "peak_price": 235.0,
-      "pct_below_peak": 14.2,
-      "still_needs_to_fall_pct": 15.8
-    },
-    {
-      "ticker": "OTB",
-      "company": "On The Beach Group",
-      "current_price": 165.2,
-      "peak_price": 197.4,
-      "pct_below_peak": 16.3,
-      "still_needs_to_fall_pct": 13.7
-    },
-    {
-      "ticker": "OXIG",
-      "company": "Oxford Instruments",
-      "current_price": 2532.0,
-      "peak_price": 3112.0,
-      "pct_below_peak": 18.6,
-      "still_needs_to_fall_pct": 11.4
-    },
-    {
-      "ticker": "PAGE",
-      "company": "PageGroup",
-      "current_price": 239.2,
-      "peak_price": 247.8,
-      "pct_below_peak": 3.5,
-      "still_needs_to_fall_pct": 26.5
-    },
-    {
-      "ticker": "PHAR",
-      "company": "Pharos Energy",
-      "current_price": 27.9,
-      "peak_price": 33.5,
-      "pct_below_peak": 16.7,
-      "still_needs_to_fall_pct": 13.3
-    },
-    {
-      "ticker": "PHI",
-      "company": "Pacific Horizon Investment Trust",
-      "current_price": 912.03,
-      "peak_price": 1146.0,
-      "pct_below_peak": 20.4,
-      "still_needs_to_fall_pct": 9.6
-    },
-    {
-      "ticker": "POLN",
-      "company": "Pollen Street Group",
-      "current_price": 954.0,
-      "peak_price": 957.0,
-      "pct_below_peak": 0.3,
-      "still_needs_to_fall_pct": 29.7
-    },
-    {
-      "ticker": "PPH",
-      "company": "PPHE Hotel Group",
-      "current_price": 1618.6,
-      "peak_price": 1966.0,
-      "pct_below_peak": 17.7,
-      "still_needs_to_fall_pct": 12.3
-    },
-    {
-      "ticker": "PRV",
-      "company": "Porvair",
-      "current_price": 831.0,
-      "peak_price": 906.0,
-      "pct_below_peak": 8.3,
-      "still_needs_to_fall_pct": 21.7
-    },
-    {
-      "ticker": "PTEC",
-      "company": "Playtech",
-      "current_price": 366.4,
-      "peak_price": 445.0,
-      "pct_below_peak": 17.7,
-      "still_needs_to_fall_pct": 12.3
-    },
-    {
-      "ticker": "REL",
-      "company": "RELX",
-      "current_price": 3254.0,
-      "peak_price": 3300.0,
-      "pct_below_peak": 1.4,
-      "still_needs_to_fall_pct": 28.6
-    },
-    {
-      "ticker": "ROSE",
-      "company": "Rosebank Industries",
-      "current_price": 354.0,
-      "peak_price": 384.0,
-      "pct_below_peak": 7.8,
-      "still_needs_to_fall_pct": 22.2
-    },
-    {
-      "ticker": "RR",
-      "company": "Rolls-Royce Holdings",
-      "current_price": 1406.0,
-      "peak_price": 1570.4,
-      "pct_below_peak": 10.5,
-      "still_needs_to_fall_pct": 19.5
-    },
-    {
-      "ticker": "RSW",
-      "company": "Renishaw",
-      "current_price": 4736.0,
-      "peak_price": 5990.0,
-      "pct_below_peak": 20.9,
-      "still_needs_to_fall_pct": 9.1
-    },
-    {
-      "ticker": "SAGA",
-      "company": "Saga",
-      "current_price": 926.0,
-      "peak_price": 993.0,
-      "pct_below_peak": 6.7,
-      "still_needs_to_fall_pct": 23.3
-    },
-    {
-      "ticker": "SBRE",
-      "company": "Sabre Insurance",
-      "current_price": 169.6,
-      "peak_price": 186.2,
-      "pct_below_peak": 8.9,
-      "still_needs_to_fall_pct": 21.1
-    },
-    {
-      "ticker": "SCT",
-      "company": "Softcat",
-      "current_price": 1888.21,
-      "peak_price": 2112.0,
+      "ticker": "HFD",
+      "company": "Halfords",
+      "current_price": 252.0,
+      "peak_price": 282.0,
       "pct_below_peak": 10.6,
       "still_needs_to_fall_pct": 19.4
     },
     {
+      "ticker": "HGT",
+      "company": "Hg Capital Trust",
+      "current_price": 357.5,
+      "peak_price": 440.5,
+      "pct_below_peak": 18.8,
+      "still_needs_to_fall_pct": 11.2
+    },
+    {
+      "ticker": "HILS",
+      "company": "Hill & Smith",
+      "current_price": 3075.0,
+      "peak_price": 3320.0,
+      "pct_below_peak": 7.4,
+      "still_needs_to_fall_pct": 22.6
+    },
+    {
+      "ticker": "HLMA",
+      "company": "Halma plc",
+      "current_price": 3546.0,
+      "peak_price": 4479.81,
+      "pct_below_peak": 20.8,
+      "still_needs_to_fall_pct": 9.2
+    },
+    {
+      "ticker": "HTWS",
+      "company": "Helios Towers",
+      "current_price": 240.6,
+      "peak_price": 242.4,
+      "pct_below_peak": 0.7,
+      "still_needs_to_fall_pct": 29.3
+    },
+    {
+      "ticker": "ICG",
+      "company": "ICG",
+      "current_price": 1676.0,
+      "peak_price": 2060.0,
+      "pct_below_peak": 18.6,
+      "still_needs_to_fall_pct": 11.4
+    },
+    {
+      "ticker": "III",
+      "company": "3i",
+      "current_price": 2515.0,
+      "peak_price": 2934.0,
+      "pct_below_peak": 14.3,
+      "still_needs_to_fall_pct": 15.7
+    },
+    {
+      "ticker": "IPO",
+      "company": "IP Group",
+      "current_price": 76.5,
+      "peak_price": 80.9,
+      "pct_below_peak": 5.4,
+      "still_needs_to_fall_pct": 24.6
+    },
+    {
+      "ticker": "ITH",
+      "company": "Ithaca Energy",
+      "current_price": 224.8,
+      "peak_price": 312.6,
+      "pct_below_peak": 28.1,
+      "still_needs_to_fall_pct": 1.9
+    },
+    {
+      "ticker": "JD",
+      "company": "JD Sports",
+      "current_price": 77.92,
+      "peak_price": 97.6,
+      "pct_below_peak": 20.2,
+      "still_needs_to_fall_pct": 9.8
+    },
+    {
+      "ticker": "KLR",
+      "company": "Keller Group",
+      "current_price": 2838.0,
+      "peak_price": 3438.0,
+      "pct_below_peak": 17.5,
+      "still_needs_to_fall_pct": 12.5
+    },
+    {
+      "ticker": "KNOS",
+      "company": "Kainos",
+      "current_price": 1120.0,
+      "peak_price": 1341.0,
+      "pct_below_peak": 16.5,
+      "still_needs_to_fall_pct": 13.5
+    },
+    {
+      "ticker": "LSEG",
+      "company": "London Stock Exchange Group",
+      "current_price": 10455.0,
+      "peak_price": 10685.0,
+      "pct_below_peak": 2.2,
+      "still_needs_to_fall_pct": 27.8
+    },
+    {
+      "ticker": "LUCE",
+      "company": "Luceco",
+      "current_price": 187.5,
+      "peak_price": 240.0,
+      "pct_below_peak": 21.9,
+      "still_needs_to_fall_pct": 8.1
+    },
+    {
+      "ticker": "MAJE",
+      "company": "Majedie Investments",
+      "current_price": 327.0,
+      "peak_price": 350.0,
+      "pct_below_peak": 6.6,
+      "still_needs_to_fall_pct": 23.4
+    },
+    {
+      "ticker": "MARS",
+      "company": "Marston's",
+      "current_price": 48.0,
+      "peak_price": 60.1,
+      "pct_below_peak": 20.1,
+      "still_needs_to_fall_pct": 9.9
+    },
+    {
+      "ticker": "MER",
+      "company": "Mears Group",
+      "current_price": 436.0,
+      "peak_price": 455.0,
+      "pct_below_peak": 4.2,
+      "still_needs_to_fall_pct": 25.8
+    },
+    {
+      "ticker": "MMIT",
+      "company": "Mobius Investment Trust",
+      "current_price": 155.0,
+      "peak_price": 190.0,
+      "pct_below_peak": 18.4,
+      "still_needs_to_fall_pct": 11.6
+    },
+    {
+      "ticker": "MOON",
+      "company": "Moonpig",
+      "current_price": 209.6,
+      "peak_price": 297.8,
+      "pct_below_peak": 29.6,
+      "still_needs_to_fall_pct": 0.4
+    },
+    {
+      "ticker": "MTLN",
+      "company": "Metlen Energy & Metals",
+      "current_price": 39.98,
+      "peak_price": 50.85,
+      "pct_below_peak": 21.4,
+      "still_needs_to_fall_pct": 8.6
+    },
+    {
+      "ticker": "MTRO",
+      "company": "Metro Bank",
+      "current_price": 154.2,
+      "peak_price": 196.0,
+      "pct_below_peak": 21.3,
+      "still_needs_to_fall_pct": 8.7
+    },
+    {
+      "ticker": "NCC",
+      "company": "NCC Group",
+      "current_price": 154.6,
+      "peak_price": 177.0,
+      "pct_below_peak": 12.7,
+      "still_needs_to_fall_pct": 17.3
+    },
+    {
+      "ticker": "ONT",
+      "company": "Oxford Nanopore Technologies",
+      "current_price": 204.6,
+      "peak_price": 235.0,
+      "pct_below_peak": 12.9,
+      "still_needs_to_fall_pct": 17.1
+    },
+    {
+      "ticker": "OTB",
+      "company": "On The Beach Group",
+      "current_price": 162.2,
+      "peak_price": 197.4,
+      "pct_below_peak": 17.8,
+      "still_needs_to_fall_pct": 12.2
+    },
+    {
+      "ticker": "OXIG",
+      "company": "Oxford Instruments",
+      "current_price": 2596.0,
+      "peak_price": 3112.0,
+      "pct_below_peak": 16.6,
+      "still_needs_to_fall_pct": 13.4
+    },
+    {
+      "ticker": "PAGE",
+      "company": "PageGroup",
+      "current_price": 233.6,
+      "peak_price": 247.8,
+      "pct_below_peak": 5.7,
+      "still_needs_to_fall_pct": 24.3
+    },
+    {
+      "ticker": "PHAR",
+      "company": "Pharos Energy",
+      "current_price": 28.0,
+      "peak_price": 33.5,
+      "pct_below_peak": 16.4,
+      "still_needs_to_fall_pct": 13.6
+    },
+    {
+      "ticker": "PHI",
+      "company": "Pacific Horizon Investment Trust",
+      "current_price": 917.8,
+      "peak_price": 1146.0,
+      "pct_below_peak": 19.9,
+      "still_needs_to_fall_pct": 10.1
+    },
+    {
+      "ticker": "POLN",
+      "company": "Pollen Street Group",
+      "current_price": 963.0,
+      "peak_price": 963.0,
+      "pct_below_peak": 0.0,
+      "still_needs_to_fall_pct": 30.0
+    },
+    {
+      "ticker": "PPH",
+      "company": "PPHE Hotel Group",
+      "current_price": 1632.0,
+      "peak_price": 1966.0,
+      "pct_below_peak": 17.0,
+      "still_needs_to_fall_pct": 13.0
+    },
+    {
+      "ticker": "PRV",
+      "company": "Porvair",
+      "current_price": 839.63,
+      "peak_price": 906.0,
+      "pct_below_peak": 7.3,
+      "still_needs_to_fall_pct": 22.7
+    },
+    {
+      "ticker": "PTEC",
+      "company": "Playtech",
+      "current_price": 366.8,
+      "peak_price": 445.0,
+      "pct_below_peak": 17.6,
+      "still_needs_to_fall_pct": 12.4
+    },
+    {
+      "ticker": "REL",
+      "company": "RELX",
+      "current_price": 3196.0,
+      "peak_price": 3300.0,
+      "pct_below_peak": 3.2,
+      "still_needs_to_fall_pct": 26.8
+    },
+    {
+      "ticker": "ROSE",
+      "company": "Rosebank Industries",
+      "current_price": 355.0,
+      "peak_price": 384.0,
+      "pct_below_peak": 7.6,
+      "still_needs_to_fall_pct": 22.4
+    },
+    {
+      "ticker": "RR",
+      "company": "Rolls-Royce Holdings",
+      "current_price": 1400.8,
+      "peak_price": 1570.4,
+      "pct_below_peak": 10.8,
+      "still_needs_to_fall_pct": 19.2
+    },
+    {
+      "ticker": "RSW",
+      "company": "Renishaw",
+      "current_price": 4798.0,
+      "peak_price": 5990.0,
+      "pct_below_peak": 19.9,
+      "still_needs_to_fall_pct": 10.1
+    },
+    {
+      "ticker": "SAGA",
+      "company": "Saga",
+      "current_price": 908.0,
+      "peak_price": 993.0,
+      "pct_below_peak": 8.6,
+      "still_needs_to_fall_pct": 21.4
+    },
+    {
+      "ticker": "SBRE",
+      "company": "Sabre Insurance",
+      "current_price": 171.2,
+      "peak_price": 186.2,
+      "pct_below_peak": 8.1,
+      "still_needs_to_fall_pct": 21.9
+    },
+    {
+      "ticker": "SCT",
+      "company": "Softcat",
+      "current_price": 1890.0,
+      "peak_price": 2112.0,
+      "pct_below_peak": 10.5,
+      "still_needs_to_fall_pct": 19.5
+    },
+    {
       "ticker": "SFR",
       "company": "Severfield",
-      "current_price": 51.67,
-      "peak_price": 51.67,
+      "current_price": 52.4,
+      "peak_price": 52.4,
       "pct_below_peak": 0.0,
       "still_needs_to_fall_pct": 30.0
     },
     {
       "ticker": "SGRO",
       "company": "Segro",
-      "current_price": 932.2,
+      "current_price": 937.8,
       "peak_price": 997.4,
-      "pct_below_peak": 6.5,
-      "still_needs_to_fall_pct": 23.5
+      "pct_below_peak": 6.0,
+      "still_needs_to_fall_pct": 24.0
     },
     {
       "ticker": "SHEL",
       "company": "Shell plc",
-      "current_price": 3517.0,
+      "current_price": 3499.5,
       "peak_price": 4038.0,
-      "pct_below_peak": 12.9,
-      "still_needs_to_fall_pct": 17.1
+      "pct_below_peak": 13.3,
+      "still_needs_to_fall_pct": 16.7
     },
     {
       "ticker": "SMIN",
       "company": "Smiths Group",
-      "current_price": 2759.0,
+      "current_price": 2753.0,
       "peak_price": 2847.0,
-      "pct_below_peak": 3.1,
-      "still_needs_to_fall_pct": 26.9
+      "pct_below_peak": 3.3,
+      "still_needs_to_fall_pct": 26.7
     },
     {
       "ticker": "SMT",
       "company": "Scottish Mortgage Investment Trust",
-      "current_price": 1523.0,
+      "current_price": 1535.5,
       "peak_price": 1637.5,
-      "pct_below_peak": 7.0,
-      "still_needs_to_fall_pct": 23.0
+      "pct_below_peak": 6.2,
+      "still_needs_to_fall_pct": 23.8
     },
     {
       "ticker": "SSIT",
       "company": "Seraphim Space Investment Trust",
-      "current_price": 183.2,
+      "current_price": 186.92,
       "peak_price": 204.5,
-      "pct_below_peak": 10.4,
-      "still_needs_to_fall_pct": 19.6
-    },
-    {
-      "ticker": "STB",
-      "company": "Secure Trust Bank",
-      "current_price": 1298.36,
-      "peak_price": 1606.0,
-      "pct_below_peak": 19.2,
-      "still_needs_to_fall_pct": 10.8
-    },
-    {
-      "ticker": "TBCG",
-      "company": "TBC Bank",
-      "current_price": 5540.0,
-      "peak_price": 5565.0,
-      "pct_below_peak": 0.4,
-      "still_needs_to_fall_pct": 29.6
-    },
-    {
-      "ticker": "TEM",
-      "company": "Templeton Emerging Markets Investment Trust",
-      "current_price": 287.0,
-      "peak_price": 342.47,
-      "pct_below_peak": 16.2,
-      "still_needs_to_fall_pct": 13.8
-    },
-    {
-      "ticker": "TEP",
-      "company": "Telecom Plus",
-      "current_price": 818.0,
-      "peak_price": 945.0,
-      "pct_below_peak": 13.4,
-      "still_needs_to_fall_pct": 16.6
-    },
-    {
-      "ticker": "THG",
-      "company": "THG",
-      "current_price": 36.56,
-      "peak_price": 41.26,
-      "pct_below_peak": 11.4,
-      "still_needs_to_fall_pct": 18.6
-    },
-    {
-      "ticker": "TRI",
-      "company": "Trifast",
-      "current_price": 67.1,
-      "peak_price": 92.6,
-      "pct_below_peak": 27.5,
-      "still_needs_to_fall_pct": 2.5
-    },
-    {
-      "ticker": "TRN",
-      "company": "Trainline",
-      "current_price": 190.1,
-      "peak_price": 254.4,
-      "pct_below_peak": 25.3,
-      "still_needs_to_fall_pct": 4.7
-    },
-    {
-      "ticker": "VCT",
-      "company": "Victrex",
-      "current_price": 1006.0,
-      "peak_price": 1030.0,
-      "pct_below_peak": 2.3,
-      "still_needs_to_fall_pct": 27.7
-    },
-    {
-      "ticker": "VOD",
-      "company": "Vodafone Group",
-      "current_price": 120.47,
-      "peak_price": 131.75,
       "pct_below_peak": 8.6,
       "still_needs_to_fall_pct": 21.4
     },
     {
+      "ticker": "STB",
+      "company": "Secure Trust Bank",
+      "current_price": 1296.0,
+      "peak_price": 1606.0,
+      "pct_below_peak": 19.3,
+      "still_needs_to_fall_pct": 10.7
+    },
+    {
+      "ticker": "TBCG",
+      "company": "TBC Bank",
+      "current_price": 5500.0,
+      "peak_price": 5565.0,
+      "pct_below_peak": 1.2,
+      "still_needs_to_fall_pct": 28.8
+    },
+    {
+      "ticker": "TEM",
+      "company": "Templeton Emerging Markets Investment Trust",
+      "current_price": 288.0,
+      "peak_price": 342.47,
+      "pct_below_peak": 15.9,
+      "still_needs_to_fall_pct": 14.1
+    },
+    {
+      "ticker": "TEP",
+      "company": "Telecom Plus",
+      "current_price": 807.0,
+      "peak_price": 945.0,
+      "pct_below_peak": 14.6,
+      "still_needs_to_fall_pct": 15.4
+    },
+    {
+      "ticker": "THG",
+      "company": "THG",
+      "current_price": 36.52,
+      "peak_price": 41.26,
+      "pct_below_peak": 11.5,
+      "still_needs_to_fall_pct": 18.5
+    },
+    {
+      "ticker": "TRI",
+      "company": "Trifast",
+      "current_price": 65.64,
+      "peak_price": 92.6,
+      "pct_below_peak": 29.1,
+      "still_needs_to_fall_pct": 0.9
+    },
+    {
+      "ticker": "TRN",
+      "company": "Trainline",
+      "current_price": 186.2,
+      "peak_price": 254.4,
+      "pct_below_peak": 26.8,
+      "still_needs_to_fall_pct": 3.2
+    },
+    {
+      "ticker": "VCT",
+      "company": "Victrex",
+      "current_price": 1022.0,
+      "peak_price": 1030.0,
+      "pct_below_peak": 0.8,
+      "still_needs_to_fall_pct": 29.2
+    },
+    {
+      "ticker": "VOD",
+      "company": "Vodafone Group",
+      "current_price": 120.75,
+      "peak_price": 131.75,
+      "pct_below_peak": 8.3,
+      "still_needs_to_fall_pct": 21.7
+    },
+    {
       "ticker": "WIZZ",
       "company": "Wizz Air",
-      "current_price": 1147.0,
+      "current_price": 1140.0,
       "peak_price": 1225.0,
-      "pct_below_peak": 6.4,
-      "still_needs_to_fall_pct": 23.6
+      "pct_below_peak": 6.9,
+      "still_needs_to_fall_pct": 23.1
     },
     {
       "ticker": "WOSG",
       "company": "Watches of Switzerland",
-      "current_price": 708.0,
+      "current_price": 680.5,
       "peak_price": 795.0,
-      "pct_below_peak": 10.9,
-      "still_needs_to_fall_pct": 19.1
+      "pct_below_peak": 14.4,
+      "still_needs_to_fall_pct": 15.6
     },
     {
       "ticker": "XAR",
       "company": "Xaar",
-      "current_price": 145.0,
+      "current_price": 140.0,
       "peak_price": 160.5,
-      "pct_below_peak": 9.7,
-      "still_needs_to_fall_pct": 20.3
+      "pct_below_peak": 12.8,
+      "still_needs_to_fall_pct": 17.2
     },
     {
       "ticker": "ZTF",
       "company": "Zotefoams",
-      "current_price": 436.95,
+      "current_price": 437.5,
       "peak_price": 500.0,
-      "pct_below_peak": 12.6,
-      "still_needs_to_fall_pct": 17.4
+      "pct_below_peak": 12.5,
+      "still_needs_to_fall_pct": 17.5
     },
     {
       "ticker": "SGE",
       "company": "Sage Group",
-      "current_price": 1160.0,
+      "current_price": 1140.5,
       "peak_price": 1203.5,
-      "pct_below_peak": 3.6,
-      "still_needs_to_fall_pct": 26.4
+      "pct_below_peak": 5.2,
+      "still_needs_to_fall_pct": 24.8
     },
     {
       "ticker": "WPP",
       "company": "WPP",
-      "current_price": 404.6,
+      "current_price": 387.5,
       "peak_price": 425.5,
-      "pct_below_peak": 4.9,
-      "still_needs_to_fall_pct": 25.1
+      "pct_below_peak": 8.9,
+      "still_needs_to_fall_pct": 21.1
     },
     {
       "ticker": "MEGP",
       "company": "ME Group International",
-      "current_price": 102.8,
+      "current_price": 101.6,
       "peak_price": 129.8,
-      "pct_below_peak": 20.8,
-      "still_needs_to_fall_pct": 9.2
+      "pct_below_peak": 21.7,
+      "still_needs_to_fall_pct": 8.3
     },
     {
       "ticker": "RS1",
       "company": "RS Group",
-      "current_price": 777.5,
+      "current_price": 780.0,
       "peak_price": 815.0,
-      "pct_below_peak": 4.6,
-      "still_needs_to_fall_pct": 25.4
+      "pct_below_peak": 4.3,
+      "still_needs_to_fall_pct": 25.7
     },
     {
       "ticker": "SYNT",
       "company": "Synthomer",
-      "current_price": 109.47,
+      "current_price": 108.0,
       "peak_price": 122.0,
-      "pct_below_peak": 10.3,
-      "still_needs_to_fall_pct": 19.7
+      "pct_below_peak": 11.5,
+      "still_needs_to_fall_pct": 18.5
     },
     {
       "ticker": "TPK",
       "company": "Travis Perkins",
-      "current_price": 545.5,
+      "current_price": 548.0,
       "peak_price": 678.5,
-      "pct_below_peak": 19.6,
-      "still_needs_to_fall_pct": 10.4
+      "pct_below_peak": 19.2,
+      "still_needs_to_fall_pct": 10.8
     },
     {
       "ticker": "ELM",
       "company": "Elementis",
-      "current_price": 191.8,
+      "current_price": 190.0,
       "peak_price": 197.4,
-      "pct_below_peak": 2.8,
-      "still_needs_to_fall_pct": 27.2
+      "pct_below_peak": 3.7,
+      "still_needs_to_fall_pct": 26.3
     },
     {
       "ticker": "FAN",
       "company": "Volution Group",
-      "current_price": 628.0,
+      "current_price": 623.0,
       "peak_price": 693.0,
-      "pct_below_peak": 9.4,
-      "still_needs_to_fall_pct": 20.6
+      "pct_below_peak": 10.1,
+      "still_needs_to_fall_pct": 19.9
     },
     {
       "ticker": "OCDO",
       "company": "Ocado Group",
-      "current_price": 291.2,
+      "current_price": 290.0,
       "peak_price": 356.4,
-      "pct_below_peak": 18.3,
-      "still_needs_to_fall_pct": 11.7
+      "pct_below_peak": 18.6,
+      "still_needs_to_fall_pct": 11.4
     },
     {
       "ticker": "BREE",
       "company": "Breedon Group",
-      "current_price": 304.6,
+      "current_price": 304.8,
       "peak_price": 360.2,
       "pct_below_peak": 15.4,
       "still_needs_to_fall_pct": 14.6
@@ -873,58 +873,58 @@
     {
       "ticker": "GEN",
       "company": "Genuit Group",
-      "current_price": 247.0,
+      "current_price": 245.4,
       "peak_price": 313.6,
-      "pct_below_peak": 21.2,
-      "still_needs_to_fall_pct": 8.8
+      "pct_below_peak": 21.7,
+      "still_needs_to_fall_pct": 8.3
     },
     {
       "ticker": "GRG",
       "company": "Greggs",
-      "current_price": 2256.0,
+      "current_price": 2226.0,
       "peak_price": 2418.0,
-      "pct_below_peak": 6.7,
-      "still_needs_to_fall_pct": 23.3
+      "pct_below_peak": 7.9,
+      "still_needs_to_fall_pct": 22.1
     },
     {
       "ticker": "QQ",
       "company": "Qinetiq",
-      "current_price": 539.5,
+      "current_price": 524.5,
       "peak_price": 571.5,
-      "pct_below_peak": 5.6,
-      "still_needs_to_fall_pct": 24.4
+      "pct_below_peak": 8.2,
+      "still_needs_to_fall_pct": 21.8
     },
     {
       "ticker": "SRP",
       "company": "Serco",
-      "current_price": 289.8,
+      "current_price": 288.8,
       "peak_price": 290.8,
-      "pct_below_peak": 0.3,
-      "still_needs_to_fall_pct": 29.7
+      "pct_below_peak": 0.7,
+      "still_needs_to_fall_pct": 29.3
     },
     {
       "ticker": "FOUR",
       "company": "4imprint",
-      "current_price": 3848.0,
+      "current_price": 3826.0,
       "peak_price": 4784.0,
-      "pct_below_peak": 19.6,
-      "still_needs_to_fall_pct": 10.4
+      "pct_below_peak": 20.0,
+      "still_needs_to_fall_pct": 10.0
     },
     {
       "ticker": "MNDI",
       "company": "Mondi",
-      "current_price": 722.6,
+      "current_price": 706.4,
       "peak_price": 878.4,
-      "pct_below_peak": 17.7,
-      "still_needs_to_fall_pct": 12.3
+      "pct_below_peak": 19.6,
+      "still_needs_to_fall_pct": 10.4
     },
     {
       "ticker": "RWA",
       "company": "Robert Walters",
-      "current_price": 129.0,
+      "current_price": 126.5,
       "peak_price": 164.0,
-      "pct_below_peak": 21.3,
-      "still_needs_to_fall_pct": 8.7
+      "pct_below_peak": 22.9,
+      "still_needs_to_fall_pct": 7.1
     },
     {
       "ticker": "GAMA",
@@ -937,274 +937,274 @@
     {
       "ticker": "TTG",
       "company": "TT Electronics",
-      "current_price": 237.0,
+      "current_price": 229.5,
       "peak_price": 242.5,
-      "pct_below_peak": 2.3,
-      "still_needs_to_fall_pct": 27.7
+      "pct_below_peak": 5.4,
+      "still_needs_to_fall_pct": 24.6
     },
     {
       "ticker": "KIE",
       "company": "Kier Group",
-      "current_price": 317.6,
+      "current_price": 322.2,
       "peak_price": 330.0,
-      "pct_below_peak": 3.8,
-      "still_needs_to_fall_pct": 26.2
+      "pct_below_peak": 2.4,
+      "still_needs_to_fall_pct": 27.6
     },
     {
       "ticker": "VSVS",
       "company": "Vesuvius",
-      "current_price": 480.2,
-      "peak_price": 483.0,
-      "pct_below_peak": 0.6,
-      "still_needs_to_fall_pct": 29.4
+      "current_price": 483.4,
+      "peak_price": 483.4,
+      "pct_below_peak": 0.0,
+      "still_needs_to_fall_pct": 30.0
     },
     {
       "ticker": "OXB",
       "company": "Oxford Biomedica",
-      "current_price": 462.19,
+      "current_price": 449.5,
       "peak_price": 555.0,
-      "pct_below_peak": 16.7,
-      "still_needs_to_fall_pct": 13.3
+      "pct_below_peak": 19.0,
+      "still_needs_to_fall_pct": 11.0
     },
     {
       "ticker": "CARD",
       "company": "Card Factory",
-      "current_price": 80.1,
+      "current_price": 80.9,
       "peak_price": 92.7,
-      "pct_below_peak": 13.6,
-      "still_needs_to_fall_pct": 16.4
+      "pct_below_peak": 12.7,
+      "still_needs_to_fall_pct": 17.3
     },
     {
       "ticker": "JDW",
       "company": "Wetherspoons",
-      "current_price": 1046.0,
+      "current_price": 1039.0,
       "peak_price": 1070.0,
-      "pct_below_peak": 2.2,
-      "still_needs_to_fall_pct": 27.8
+      "pct_below_peak": 2.9,
+      "still_needs_to_fall_pct": 27.1
     },
     {
       "ticker": "AVON",
       "company": "Avon Technologies",
-      "current_price": 2445.0,
+      "current_price": 2420.0,
       "peak_price": 2565.0,
-      "pct_below_peak": 4.7,
-      "still_needs_to_fall_pct": 25.3
+      "pct_below_peak": 5.7,
+      "still_needs_to_fall_pct": 24.3
     },
     {
       "ticker": "KMR",
       "company": "Kenmare Resources",
-      "current_price": 263.51,
+      "current_price": 278.5,
       "peak_price": 297.0,
-      "pct_below_peak": 11.3,
-      "still_needs_to_fall_pct": 18.7
-    },
-    {
-      "ticker": "MGAM",
-      "company": "Morgan Advanced Materials",
-      "current_price": 270.0,
-      "peak_price": 288.0,
       "pct_below_peak": 6.2,
       "still_needs_to_fall_pct": 23.8
     },
     {
+      "ticker": "MGAM",
+      "company": "Morgan Advanced Materials",
+      "current_price": 274.5,
+      "peak_price": 288.0,
+      "pct_below_peak": 4.7,
+      "still_needs_to_fall_pct": 25.3
+    },
+    {
       "ticker": "RCH",
       "company": "Reach",
-      "current_price": 50.6,
+      "current_price": 50.3,
       "peak_price": 51.4,
-      "pct_below_peak": 1.6,
-      "still_needs_to_fall_pct": 28.4
+      "pct_below_peak": 2.1,
+      "still_needs_to_fall_pct": 27.9
     },
     {
       "ticker": "FGP",
       "company": "FirstGroup",
-      "current_price": 236.8,
+      "current_price": 236.2,
       "peak_price": 239.0,
-      "pct_below_peak": 0.9,
-      "still_needs_to_fall_pct": 29.1
+      "pct_below_peak": 1.2,
+      "still_needs_to_fall_pct": 28.8
     },
     {
       "ticker": "TRST",
       "company": "Trustpilot",
-      "current_price": 271.8,
+      "current_price": 264.6,
       "peak_price": 283.6,
-      "pct_below_peak": 4.2,
-      "still_needs_to_fall_pct": 25.8
+      "pct_below_peak": 6.7,
+      "still_needs_to_fall_pct": 23.3
     },
     {
       "ticker": "RMV",
       "company": "Rightmove",
-      "current_price": 558.6,
+      "current_price": 544.0,
       "peak_price": 582.2,
-      "pct_below_peak": 4.1,
-      "still_needs_to_fall_pct": 25.9
+      "pct_below_peak": 6.6,
+      "still_needs_to_fall_pct": 23.4
     },
     {
       "ticker": "SNWS",
       "company": "Smiths News",
-      "current_price": 71.4,
+      "current_price": 73.66,
       "peak_price": 83.8,
-      "pct_below_peak": 14.8,
-      "still_needs_to_fall_pct": 15.2
+      "pct_below_peak": 12.1,
+      "still_needs_to_fall_pct": 17.9
     },
     {
       "ticker": "EXPN",
       "company": "Experian",
-      "current_price": 3222.0,
+      "current_price": 3148.0,
       "peak_price": 3297.0,
-      "pct_below_peak": 2.3,
-      "still_needs_to_fall_pct": 27.7
+      "pct_below_peak": 4.5,
+      "still_needs_to_fall_pct": 25.5
     },
     {
       "ticker": "IMB",
       "company": "Imperial Brands",
-      "current_price": 3685.0,
-      "peak_price": 3685.0,
+      "current_price": 3702.99,
+      "peak_price": 3702.99,
       "pct_below_peak": 0.0,
       "still_needs_to_fall_pct": 30.0
     },
     {
       "ticker": "IWG",
       "company": "International Workplace Group",
-      "current_price": 220.2,
+      "current_price": 212.8,
       "peak_price": 225.8,
-      "pct_below_peak": 2.5,
-      "still_needs_to_fall_pct": 27.5
+      "pct_below_peak": 5.8,
+      "still_needs_to_fall_pct": 24.2
     },
     {
       "ticker": "PETS",
       "company": "Pets at Home",
-      "current_price": 291.0,
+      "current_price": 286.8,
       "peak_price": 297.4,
-      "pct_below_peak": 2.2,
-      "still_needs_to_fall_pct": 27.8
+      "pct_below_peak": 3.6,
+      "still_needs_to_fall_pct": 26.4
     },
     {
       "ticker": "RNK",
       "company": "Rank Group",
-      "current_price": 80.1,
+      "current_price": 84.0,
       "peak_price": 93.9,
-      "pct_below_peak": 14.7,
-      "still_needs_to_fall_pct": 15.3
+      "pct_below_peak": 10.5,
+      "still_needs_to_fall_pct": 19.5
     },
     {
       "ticker": "WIX",
       "company": "Wickes",
-      "current_price": 210.5,
+      "current_price": 208.5,
       "peak_price": 245.0,
-      "pct_below_peak": 14.1,
-      "still_needs_to_fall_pct": 15.9
+      "pct_below_peak": 14.9,
+      "still_needs_to_fall_pct": 15.1
     },
     {
       "ticker": "AUTO",
       "company": "Autotrader Group",
-      "current_price": 578.2,
+      "current_price": 565.8,
       "peak_price": 578.2,
-      "pct_below_peak": 0.0,
-      "still_needs_to_fall_pct": 30.0
+      "pct_below_peak": 2.1,
+      "still_needs_to_fall_pct": 27.9
     },
     {
       "ticker": "ENT",
       "company": "Entain",
-      "current_price": 480.7,
+      "current_price": 476.5,
       "peak_price": 497.7,
-      "pct_below_peak": 3.4,
-      "still_needs_to_fall_pct": 26.6
+      "pct_below_peak": 4.3,
+      "still_needs_to_fall_pct": 25.7
     },
     {
       "ticker": "MONY",
       "company": "MONY Group",
-      "current_price": 234.06,
+      "current_price": 228.55,
       "peak_price": 235.4,
-      "pct_below_peak": 0.6,
-      "still_needs_to_fall_pct": 29.4
+      "pct_below_peak": 2.9,
+      "still_needs_to_fall_pct": 27.1
     },
     {
       "ticker": "RTO",
       "company": "Rentokil Initial",
-      "current_price": 384.1,
+      "current_price": 371.3,
       "peak_price": 391.4,
-      "pct_below_peak": 1.9,
-      "still_needs_to_fall_pct": 28.1
+      "pct_below_peak": 5.1,
+      "still_needs_to_fall_pct": 24.9
     },
     {
       "ticker": "SMWH",
       "company": "WHSmith",
-      "current_price": 336.4,
+      "current_price": 324.0,
       "peak_price": 447.0,
-      "pct_below_peak": 24.7,
-      "still_needs_to_fall_pct": 5.3
+      "pct_below_peak": 27.5,
+      "still_needs_to_fall_pct": 2.5
     },
     {
       "ticker": "SVS",
       "company": "Savills",
-      "current_price": 1078.0,
+      "current_price": 1070.0,
       "peak_price": 1164.0,
-      "pct_below_peak": 7.4,
-      "still_needs_to_fall_pct": 22.6
+      "pct_below_peak": 8.1,
+      "still_needs_to_fall_pct": 21.9
     },
     {
       "ticker": "BYG",
       "company": "Big Yellow Group",
-      "current_price": 910.5,
+      "current_price": 899.0,
       "peak_price": 967.5,
-      "pct_below_peak": 5.9,
-      "still_needs_to_fall_pct": 24.1
+      "pct_below_peak": 7.1,
+      "still_needs_to_fall_pct": 22.9
     },
     {
       "ticker": "CVSG",
       "company": "CVS Group",
-      "current_price": 1395.0,
+      "current_price": 1385.0,
       "peak_price": 1450.0,
-      "pct_below_peak": 3.8,
-      "still_needs_to_fall_pct": 26.2
+      "pct_below_peak": 4.5,
+      "still_needs_to_fall_pct": 25.5
     },
     {
       "ticker": "AEP",
       "company": "AEP Plantations",
-      "current_price": 143.2,
+      "current_price": 146.0,
       "peak_price": 178.96,
-      "pct_below_peak": 20.0,
-      "still_needs_to_fall_pct": 10.0
+      "pct_below_peak": 18.4,
+      "still_needs_to_fall_pct": 11.6
     },
     {
       "ticker": "REC",
       "company": "Record",
-      "current_price": 44.2,
+      "current_price": 43.2,
       "peak_price": 52.0,
-      "pct_below_peak": 15.0,
-      "still_needs_to_fall_pct": 15.0
+      "pct_below_peak": 16.9,
+      "still_needs_to_fall_pct": 13.1
     },
     {
       "ticker": "EDV",
       "company": "Endeavour Mining",
-      "current_price": 3546.0,
+      "current_price": 3525.0,
       "peak_price": 4287.13,
-      "pct_below_peak": 17.3,
-      "still_needs_to_fall_pct": 12.7
+      "pct_below_peak": 17.8,
+      "still_needs_to_fall_pct": 12.2
     },
     {
       "ticker": "CYN",
       "company": "CQS Natural Resources",
-      "current_price": 328.16,
+      "current_price": 329.0,
       "peak_price": 427.91,
-      "pct_below_peak": 23.3,
-      "still_needs_to_fall_pct": 6.7
+      "pct_below_peak": 23.1,
+      "still_needs_to_fall_pct": 6.9
     },
     {
       "ticker": "XPP",
       "company": "XP Power",
-      "current_price": 1562.0,
+      "current_price": 1596.0,
       "peak_price": 2100.0,
-      "pct_below_peak": 25.6,
-      "still_needs_to_fall_pct": 4.4
+      "pct_below_peak": 24.0,
+      "still_needs_to_fall_pct": 6.0
     },
     {
       "ticker": "RTW",
       "company": "RTW Biotech Opportunities",
-      "current_price": 2.72,
+      "current_price": 2.71,
       "peak_price": 2.83,
-      "pct_below_peak": 4.0,
-      "still_needs_to_fall_pct": 26.0
+      "pct_below_peak": 4.2,
+      "still_needs_to_fall_pct": 25.8
     }
   ]
 }

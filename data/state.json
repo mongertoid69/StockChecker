@@ -549,8 +549,8 @@
       "signal_date": "2026-04-15",
       "growth_pct": 20.2,
       "pre_event_vol": 2.08,
-      "peak_price": 957.0,
-      "peak_date": "2026-12-11"
+      "peak_price": 963.0,
+      "peak_date": "2026-12-14"
     },
     "PPH": {
       "company": "PPHE Hotel Group",
@@ -637,8 +637,8 @@
       "signal_date": "2026-06-29",
       "growth_pct": 23.5,
       "pre_event_vol": 3.59,
-      "peak_price": 51.66999816894531,
-      "peak_date": "2026-12-15"
+      "peak_price": 52.400001525878906,
+      "peak_date": "2026-12-16"
     },
     "SGRO": {
       "company": "Segro",
@@ -965,8 +965,8 @@
       "signal_date": "2026-09-29",
       "growth_pct": 21.9,
       "pre_event_vol": 2.15,
-      "peak_price": 483.0,
-      "peak_date": "2026-12-11"
+      "peak_price": 483.3999938964844,
+      "peak_date": "2026-12-16"
     },
     "OXB": {
       "company": "Oxford Biomedica",
@@ -1069,8 +1069,8 @@
       "signal_date": "2026-10-30",
       "growth_pct": 20.3,
       "pre_event_vol": 1.46,
-      "peak_price": 3685.0,
-      "peak_date": "2026-12-15"
+      "peak_price": 3702.991943359375,
+      "peak_date": "2026-12-16"
     },
     "IWG": {
       "company": "International Workplace Group",
