@@ -728,14 +728,6 @@
       "peak_price": 41.2599983215332,
       "peak_date": "2026-10-29"
     },
-    "TRI": {
-      "company": "Trifast",
-      "signal_date": "2026-07-10",
-      "growth_pct": 21.8,
-      "pre_event_vol": 3.01,
-      "peak_price": 92.5999984741211,
-      "peak_date": "2026-08-13"
-    },
     "TRN": {
       "company": "Trainline",
       "signal_date": "2026-03-31",
