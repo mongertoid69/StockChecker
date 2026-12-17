@@ -181,8 +181,8 @@
       "signal_date": "2026-04-20",
       "growth_pct": 20.6,
       "pre_event_vol": 2.69,
-      "peak_price": 4064.0,
-      "peak_date": "2026-12-08"
+      "peak_price": 4065.0,
+      "peak_date": "2026-12-17"
     },
     "CURY": {
       "company": "Currys",
@@ -197,8 +197,8 @@
       "signal_date": "2026-05-01",
       "growth_pct": 21.9,
       "pre_event_vol": 2.3,
-      "peak_price": 6475.0,
-      "peak_date": "2026-11-26"
+      "peak_price": 6480.0,
+      "peak_date": "2026-12-17"
     },
     "DPLM": {
       "company": "Diploma",
@@ -277,8 +277,8 @@
       "signal_date": "2026-07-22",
       "growth_pct": 20.7,
       "pre_event_vol": 1.88,
-      "peak_price": 719.0,
-      "peak_date": "2026-11-03"
+      "peak_price": 720.0,
+      "peak_date": "2026-12-17"
     },
     "GNC": {
       "company": "Greencore",
@@ -357,8 +357,8 @@
       "signal_date": "2026-05-11",
       "growth_pct": 22.5,
       "pre_event_vol": 2.46,
-      "peak_price": 242.39999389648438,
-      "peak_date": "2026-05-11"
+      "peak_price": 244.1999969482422,
+      "peak_date": "2026-12-17"
     },
     "ICG": {
       "company": "ICG",
@@ -701,8 +701,8 @@
       "signal_date": "2026-04-17",
       "growth_pct": 22.9,
       "pre_event_vol": 2.77,
-      "peak_price": 5565.0,
-      "peak_date": "2026-12-11"
+      "peak_price": 5605.0,
+      "peak_date": "2026-12-17"
     },
     "TEM": {
       "company": "Templeton Emerging Markets Investment Trust",
@@ -727,14 +727,6 @@
       "pre_event_vol": 3.55,
       "peak_price": 41.2599983215332,
       "peak_date": "2026-10-29"
-    },
-    "TRN": {
-      "company": "Trainline",
-      "signal_date": "2026-03-31",
-      "growth_pct": 22.4,
-      "pre_event_vol": 2.56,
-      "peak_price": 254.39999389648438,
-      "peak_date": "2026-08-14"
     },
     "VCT": {
       "company": "Victrex",
@@ -1207,6 +1199,14 @@
       "pre_event_vol": 1.66,
       "peak_price": 2.8299999237060547,
       "peak_date": "2026-12-04"
+    },
+    "TRI": {
+      "company": "Trifast",
+      "signal_date": "2026-07-15",
+      "growth_pct": 22.2,
+      "pre_event_vol": 2.66,
+      "peak_price": 82.58753967285156,
+      "peak_date": "2026-07-15"
     }
   },
   "holdings": {
