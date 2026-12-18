@@ -21,8 +21,8 @@
       "signal_date": "2026-04-08",
       "growth_pct": 20.1,
       "pre_event_vol": 1.76,
-      "peak_price": 619.5,
-      "peak_date": "2026-12-11"
+      "peak_price": 624.5,
+      "peak_date": "2026-12-18"
     },
     "APN": {
       "company": "Applied Nutrition",
@@ -277,8 +277,8 @@
       "signal_date": "2026-07-22",
       "growth_pct": 20.7,
       "pre_event_vol": 1.88,
-      "peak_price": 720.0,
-      "peak_date": "2026-12-17"
+      "peak_price": 728.0,
+      "peak_date": "2026-12-18"
     },
     "GNC": {
       "company": "Greencore",
@@ -357,8 +357,8 @@
       "signal_date": "2026-05-11",
       "growth_pct": 22.5,
       "pre_event_vol": 2.46,
-      "peak_price": 244.1999969482422,
-      "peak_date": "2026-12-17"
+      "peak_price": 248.0,
+      "peak_date": "2026-12-18"
     },
     "ICG": {
       "company": "ICG",
@@ -701,8 +701,8 @@
       "signal_date": "2026-04-17",
       "growth_pct": 22.9,
       "pre_event_vol": 2.77,
-      "peak_price": 5605.0,
-      "peak_date": "2026-12-17"
+      "peak_price": 5740.0,
+      "peak_date": "2026-12-18"
     },
     "TEM": {
       "company": "Templeton Emerging Markets Investment Trust",
@@ -733,8 +733,8 @@
       "signal_date": "2026-07-23",
       "growth_pct": 20.0,
       "pre_event_vol": 2.62,
-      "peak_price": 1030.0,
-      "peak_date": "2026-12-08"
+      "peak_price": 1038.0,
+      "peak_date": "2026-12-18"
     },
     "VOD": {
       "company": "Vodafone Group",
@@ -885,8 +885,8 @@
       "signal_date": "2026-08-12",
       "growth_pct": 21.0,
       "pre_event_vol": 1.59,
-      "peak_price": 290.79998779296875,
-      "peak_date": "2026-10-29"
+      "peak_price": 293.0,
+      "peak_date": "2026-12-18"
     },
     "FOUR": {
       "company": "4imprint",
@@ -1005,8 +1005,8 @@
       "signal_date": "2026-10-13",
       "growth_pct": 21.6,
       "pre_event_vol": 3.13,
-      "peak_price": 51.400001525878906,
-      "peak_date": "2026-12-08"
+      "peak_price": 51.70000076293945,
+      "peak_date": "2026-12-18"
     },
     "FGP": {
       "company": "FirstGroup",
@@ -1120,14 +1120,6 @@
       "peak_price": 391.3999938964844,
       "peak_date": "2026-12-07"
     },
-    "SMWH": {
-      "company": "WHSmith",
-      "signal_date": "2026-11-04",
-      "growth_pct": 21.0,
-      "pre_event_vol": 2.66,
-      "peak_price": 447.0,
-      "peak_date": "2026-11-04"
-    },
     "SVS": {
       "company": "Savills",
       "signal_date": "2026-11-04",
@@ -1207,6 +1199,14 @@
       "pre_event_vol": 2.66,
       "peak_price": 82.58753967285156,
       "peak_date": "2026-07-15"
+    },
+    "GMS": {
+      "company": "Gulf Marine Services",
+      "signal_date": "2026-12-18",
+      "growth_pct": 20.2,
+      "pre_event_vol": 2.19,
+      "peak_price": 19.760000228881836,
+      "peak_date": "2026-12-18"
     }
   },
   "holdings": {
@@ -1356,6 +1356,13 @@
       "buy_price": 725.9450073242188,
       "peak_at_buy": 1041.9412841796875,
       "cycle_days": 91
+    },
+    "SMWH": {
+      "company": "WHSmith",
+      "buy_date": "2026-12-18",
+      "buy_price": 312.3999938964844,
+      "peak_at_buy": 447.0,
+      "cycle_days": 44
     }
   }
 }
