@@ -160,14 +160,6 @@
       "peak_price": 785.0,
       "peak_date": "2026-09-07"
     },
-    "CNE": {
-      "company": "Capricorn Energy",
-      "signal_date": "2026-04-07",
-      "growth_pct": 23.5,
-      "pre_event_vol": 2.75,
-      "peak_price": 450.0,
-      "peak_date": "2026-09-25"
-    },
     "CPG": {
       "company": "Compass Group",
       "signal_date": "2026-04-07",
@@ -357,8 +349,8 @@
       "signal_date": "2026-05-11",
       "growth_pct": 22.5,
       "pre_event_vol": 2.46,
-      "peak_price": 251.8000030517578,
-      "peak_date": "2026-12-21"
+      "peak_price": 252.8000030517578,
+      "peak_date": "2026-12-22"
     },
     "ICG": {
       "company": "ICG",
@@ -381,8 +373,8 @@
       "signal_date": "2026-04-21",
       "growth_pct": 23.5,
       "pre_event_vol": 2.73,
-      "peak_price": 80.9000015258789,
-      "peak_date": "2026-12-01"
+      "peak_price": 81.69999694824219,
+      "peak_date": "2026-12-22"
     },
     "ITH": {
       "company": "Ithaca Energy",
@@ -421,8 +413,8 @@
       "signal_date": "2026-03-04",
       "growth_pct": 20.8,
       "pre_event_vol": 3.85,
-      "peak_price": 10690.0,
-      "peak_date": "2026-12-21"
+      "peak_price": 10845.0,
+      "peak_date": "2026-12-22"
     },
     "LUCE": {
       "company": "Luceco",
@@ -581,8 +573,8 @@
       "signal_date": "2026-03-06",
       "growth_pct": 23.1,
       "pre_event_vol": 4.51,
-      "peak_price": 3300.0,
-      "peak_date": "2026-12-08"
+      "peak_price": 3327.0,
+      "peak_date": "2026-12-22"
     },
     "ROSE": {
       "company": "Rosebank Industries",
@@ -885,8 +877,8 @@
       "signal_date": "2026-08-12",
       "growth_pct": 21.0,
       "pre_event_vol": 1.59,
-      "peak_price": 294.6000061035156,
-      "peak_date": "2026-12-21"
+      "peak_price": 295.79998779296875,
+      "peak_date": "2026-12-22"
     },
     "FOUR": {
       "company": "4imprint",
@@ -1093,8 +1085,8 @@
       "signal_date": "2026-11-04",
       "growth_pct": 21.2,
       "pre_event_vol": 2.01,
-      "peak_price": 581.0,
-      "peak_date": "2026-12-21"
+      "peak_price": 582.5999755859375,
+      "peak_date": "2026-12-22"
     },
     "ENT": {
       "company": "Entain",
@@ -1207,6 +1199,22 @@
       "pre_event_vol": 2.19,
       "peak_price": 19.760000228881836,
       "peak_date": "2026-12-18"
+    },
+    "CORD": {
+      "company": "Cordiant Digital Infrastructure",
+      "signal_date": "2026-12-21",
+      "growth_pct": 20.6,
+      "pre_event_vol": 0.93,
+      "peak_price": 143.5449981689453,
+      "peak_date": "2026-12-21"
+    },
+    "GCP": {
+      "company": "GCP Infrastructure Investments",
+      "signal_date": "2026-12-21",
+      "growth_pct": 21.3,
+      "pre_event_vol": 0.91,
+      "peak_price": 97.63999938964844,
+      "peak_date": "2026-12-21"
     }
   },
   "holdings": {
