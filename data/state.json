@@ -53,8 +53,8 @@
       "signal_date": "2026-07-27",
       "growth_pct": 22.1,
       "pre_event_vol": 2.49,
-      "peak_price": 1229.0,
-      "peak_date": "2026-12-21"
+      "peak_price": 1245.0,
+      "peak_date": "2026-12-23"
     },
     "BGEO": {
       "company": "Lion Finance Group",
@@ -173,8 +173,8 @@
       "signal_date": "2026-04-20",
       "growth_pct": 20.6,
       "pre_event_vol": 2.69,
-      "peak_price": 4066.0,
-      "peak_date": "2026-12-21"
+      "peak_price": 4081.0,
+      "peak_date": "2026-12-23"
     },
     "CURY": {
       "company": "Currys",
@@ -229,8 +229,8 @@
       "signal_date": "2026-04-22",
       "growth_pct": 20.0,
       "pre_event_vol": 2.46,
-      "peak_price": 118.58262634277344,
-      "peak_date": "2026-04-22"
+      "peak_price": 121.0,
+      "peak_date": "2026-12-23"
     },
     "EWI": {
       "company": "Edinburgh Worldwide Investment Trust",
@@ -269,8 +269,8 @@
       "signal_date": "2026-07-22",
       "growth_pct": 20.7,
       "pre_event_vol": 1.88,
-      "peak_price": 728.0,
-      "peak_date": "2026-12-18"
+      "peak_price": 729.0,
+      "peak_date": "2026-12-23"
     },
     "GNC": {
       "company": "Greencore",
@@ -373,8 +373,8 @@
       "signal_date": "2026-04-21",
       "growth_pct": 23.5,
       "pre_event_vol": 2.73,
-      "peak_price": 81.69999694824219,
-      "peak_date": "2026-12-22"
+      "peak_price": 82.0,
+      "peak_date": "2026-12-23"
     },
     "ITH": {
       "company": "Ithaca Energy",
@@ -413,8 +413,8 @@
       "signal_date": "2026-03-04",
       "growth_pct": 20.8,
       "pre_event_vol": 3.85,
-      "peak_price": 10845.0,
-      "peak_date": "2026-12-22"
+      "peak_price": 10965.0,
+      "peak_date": "2026-12-23"
     },
     "LUCE": {
       "company": "Luceco",
@@ -573,8 +573,8 @@
       "signal_date": "2026-03-06",
       "growth_pct": 23.1,
       "pre_event_vol": 4.51,
-      "peak_price": 3327.0,
-      "peak_date": "2026-12-22"
+      "peak_price": 3342.0,
+      "peak_date": "2026-12-23"
     },
     "ROSE": {
       "company": "Rosebank Industries",
@@ -653,8 +653,8 @@
       "signal_date": "2026-04-21",
       "growth_pct": 20.9,
       "pre_event_vol": 2.27,
-      "peak_price": 2847.0,
-      "peak_date": "2026-10-06"
+      "peak_price": 2860.0,
+      "peak_date": "2026-12-23"
     },
     "SMT": {
       "company": "Scottish Mortgage Investment Trust",
@@ -877,8 +877,8 @@
       "signal_date": "2026-08-12",
       "growth_pct": 21.0,
       "pre_event_vol": 1.59,
-      "peak_price": 295.79998779296875,
-      "peak_date": "2026-12-22"
+      "peak_price": 297.3999938964844,
+      "peak_date": "2026-12-23"
     },
     "FOUR": {
       "company": "4imprint",
@@ -933,8 +933,8 @@
       "signal_date": "2026-09-18",
       "growth_pct": 23.7,
       "pre_event_vol": 2.15,
-      "peak_price": 330.0,
-      "peak_date": "2026-11-11"
+      "peak_price": 333.0,
+      "peak_date": "2026-12-23"
     },
     "VSVS": {
       "company": "Vesuvius",
@@ -1029,8 +1029,8 @@
       "signal_date": "2026-10-27",
       "growth_pct": 20.1,
       "pre_event_vol": 1.94,
-      "peak_price": 83.80000305175781,
-      "peak_date": "2026-10-30"
+      "peak_price": 84.80000305175781,
+      "peak_date": "2026-12-23"
     },
     "EXPN": {
       "company": "Experian",
@@ -1101,8 +1101,8 @@
       "signal_date": "2026-11-04",
       "growth_pct": 22.1,
       "pre_event_vol": 1.72,
-      "peak_price": 238.1999969482422,
-      "peak_date": "2026-12-21"
+      "peak_price": 239.8000030517578,
+      "peak_date": "2026-12-23"
     },
     "RTO": {
       "company": "Rentokil Initial",
@@ -1215,6 +1215,14 @@
       "pre_event_vol": 0.91,
       "peak_price": 97.63999938964844,
       "peak_date": "2026-12-21"
+    },
+    "USA": {
+      "company": "Baillie Gifford US Growth Trust",
+      "signal_date": "2026-12-23",
+      "growth_pct": 21.5,
+      "pre_event_vol": 2.45,
+      "peak_price": 395.0,
+      "peak_date": "2026-12-23"
     }
   },
   "holdings": {
@@ -1371,6 +1379,13 @@
       "buy_price": 312.3999938964844,
       "peak_at_buy": 447.0,
       "cycle_days": 44
+    },
+    "CNE": {
+      "company": "Capricorn Energy",
+      "buy_date": "2026-12-14",
+      "buy_price": 4.429999828338623,
+      "peak_at_buy": 352.0,
+      "cycle_days": 146
     }
   }
 }
