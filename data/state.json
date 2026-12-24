@@ -53,8 +53,8 @@
       "signal_date": "2026-07-27",
       "growth_pct": 22.1,
       "pre_event_vol": 2.49,
-      "peak_price": 1245.0,
-      "peak_date": "2026-12-23"
+      "peak_price": 1250.0,
+      "peak_date": "2026-12-24"
     },
     "BGEO": {
       "company": "Lion Finance Group",
@@ -173,8 +173,8 @@
       "signal_date": "2026-04-20",
       "growth_pct": 20.6,
       "pre_event_vol": 2.69,
-      "peak_price": 4081.0,
-      "peak_date": "2026-12-23"
+      "peak_price": 4094.0,
+      "peak_date": "2026-12-24"
     },
     "CURY": {
       "company": "Currys",
@@ -229,8 +229,8 @@
       "signal_date": "2026-04-22",
       "growth_pct": 20.0,
       "pre_event_vol": 2.46,
-      "peak_price": 121.0,
-      "peak_date": "2026-12-23"
+      "peak_price": 121.80000305175781,
+      "peak_date": "2026-12-24"
     },
     "EWI": {
       "company": "Edinburgh Worldwide Investment Trust",
@@ -269,8 +269,8 @@
       "signal_date": "2026-07-22",
       "growth_pct": 20.7,
       "pre_event_vol": 1.88,
-      "peak_price": 729.0,
-      "peak_date": "2026-12-23"
+      "peak_price": 732.0,
+      "peak_date": "2026-12-24"
     },
     "GNC": {
       "company": "Greencore",
@@ -349,8 +349,8 @@
       "signal_date": "2026-05-11",
       "growth_pct": 22.5,
       "pre_event_vol": 2.46,
-      "peak_price": 252.8000030517578,
-      "peak_date": "2026-12-22"
+      "peak_price": 255.39999389648438,
+      "peak_date": "2026-12-24"
     },
     "ICG": {
       "company": "ICG",
@@ -373,8 +373,8 @@
       "signal_date": "2026-04-21",
       "growth_pct": 23.5,
       "pre_event_vol": 2.73,
-      "peak_price": 82.0,
-      "peak_date": "2026-12-23"
+      "peak_price": 83.30000305175781,
+      "peak_date": "2026-12-24"
     },
     "ITH": {
       "company": "Ithaca Energy",
@@ -653,8 +653,8 @@
       "signal_date": "2026-04-21",
       "growth_pct": 20.9,
       "pre_event_vol": 2.27,
-      "peak_price": 2860.0,
-      "peak_date": "2026-12-23"
+      "peak_price": 2878.0,
+      "peak_date": "2026-12-24"
     },
     "SMT": {
       "company": "Scottish Mortgage Investment Trust",
@@ -693,8 +693,8 @@
       "signal_date": "2026-04-17",
       "growth_pct": 22.9,
       "pre_event_vol": 2.77,
-      "peak_price": 6005.0,
-      "peak_date": "2026-12-21"
+      "peak_price": 6060.0,
+      "peak_date": "2026-12-24"
     },
     "TEM": {
       "company": "Templeton Emerging Markets Investment Trust",
@@ -941,8 +941,8 @@
       "signal_date": "2026-09-29",
       "growth_pct": 21.9,
       "pre_event_vol": 2.15,
-      "peak_price": 483.3999938964844,
-      "peak_date": "2026-12-16"
+      "peak_price": 484.0,
+      "peak_date": "2026-12-24"
     },
     "OXB": {
       "company": "Oxford Biomedica",
@@ -1029,8 +1029,8 @@
       "signal_date": "2026-10-27",
       "growth_pct": 20.1,
       "pre_event_vol": 1.94,
-      "peak_price": 84.80000305175781,
-      "peak_date": "2026-12-23"
+      "peak_price": 85.5999984741211,
+      "peak_date": "2026-12-24"
     },
     "EXPN": {
       "company": "Experian",
@@ -1045,8 +1045,8 @@
       "signal_date": "2026-10-30",
       "growth_pct": 20.3,
       "pre_event_vol": 1.46,
-      "peak_price": 3702.991943359375,
-      "peak_date": "2026-12-16"
+      "peak_price": 3835.0,
+      "peak_date": "2026-12-24"
     },
     "IWG": {
       "company": "International Workplace Group",
@@ -1181,8 +1181,8 @@
       "signal_date": "2026-12-04",
       "growth_pct": 20.9,
       "pre_event_vol": 1.66,
-      "peak_price": 2.8299999237060547,
-      "peak_date": "2026-12-04"
+      "peak_price": 2.869999885559082,
+      "peak_date": "2026-12-24"
     },
     "TRI": {
       "company": "Trifast",
@@ -1221,8 +1221,8 @@
       "signal_date": "2026-12-23",
       "growth_pct": 21.5,
       "pre_event_vol": 2.45,
-      "peak_price": 395.0,
-      "peak_date": "2026-12-23"
+      "peak_price": 399.0,
+      "peak_date": "2026-12-24"
     }
   },
   "holdings": {
